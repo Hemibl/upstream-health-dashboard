@@ -1,0 +1,431 @@
+{
+  "generated": "2026-02-26T14:06:46",
+  "projects": {
+    "SFC": {
+      "name": "Someone For Coffee",
+      "color": "#f59e0b",
+      "score": 4.2,
+      "issues": {
+        "total": 32,
+        "stories": 32,
+        "epics": 0,
+        "backlog_excluded": 15
+      },
+      "status": {
+        "todo": 15,
+        "in_progress": 6,
+        "done": 11
+      },
+      "quality": {
+        "user_story_format": 97,
+        "acceptance_criteria": 38
+      },
+      "dor": {
+        "target_user_defined": 97,
+        "user_journey_mapped": 34,
+        "acceptance_criteria_written": 38,
+        "design_ux_ready": 34,
+        "technical_review_done": 6,
+        "no_blockers": 81
+      },
+      "releases": [
+        {
+          "name": "M1 - Foundation",
+          "total": 9,
+          "done": 9,
+          "target_date": null
+        },
+        {
+          "name": "M3 - Launch Readiness",
+          "total": 6,
+          "done": 2,
+          "target_date": null
+        },
+        {
+          "name": "M2 - Core Connection ",
+          "total": 13,
+          "done": 0,
+          "target_date": null
+        }
+      ]
+    },
+    "NFK": {
+      "name": "Network For Kindness",
+      "color": "#3b82f6",
+      "score": 6.8,
+      "issues": {
+        "total": 80,
+        "stories": 70,
+        "epics": 10,
+        "backlog_excluded": 20
+      },
+      "status": {
+        "todo": 37,
+        "in_progress": 10,
+        "done": 33
+      },
+      "quality": {
+        "user_story_format": 64,
+        "acceptance_criteria": 73
+      },
+      "dor": {
+        "target_user_defined": 64,
+        "user_journey_mapped": 27,
+        "acceptance_criteria_written": 73,
+        "design_ux_ready": 79,
+        "technical_review_done": 67,
+        "no_blockers": 94
+      },
+      "releases": [
+        {
+          "name": "2026 Week 8",
+          "total": 10,
+          "done": 0,
+          "target_date": null
+        },
+        {
+          "name": "2026 Week 9",
+          "total": 15,
+          "done": 0,
+          "target_date": null
+        },
+        {
+          "name": "16th of Feb 2026 Release",
+          "total": 6,
+          "done": 2,
+          "target_date": null
+        },
+        {
+          "name": "16th of March 2026 Release",
+          "total": 1,
+          "done": 0,
+          "target_date": null
+        },
+        {
+          "name": "MVP",
+          "total": 3,
+          "done": 2,
+          "target_date": null
+        },
+        {
+          "name": "1st week of Feb 2026 Release",
+          "total": 33,
+          "done": 22,
+          "target_date": null
+        },
+        {
+          "name": "1st week of March 2026 Release",
+          "total": 5,
+          "done": 0,
+          "target_date": null
+        },
+        {
+          "name": "Baltimore Hanuka Storefronts Sale",
+          "total": 1,
+          "done": 1,
+          "target_date": null
+        },
+        {
+          "name": "DV 1.0",
+          "total": 1,
+          "done": 1,
+          "target_date": null
+        }
+      ]
+    },
+    "PH": {
+      "name": "Pniney Halacha",
+      "color": "#34d399",
+      "score": 8.2,
+      "issues": {
+        "total": 30,
+        "stories": 30,
+        "epics": 0,
+        "backlog_excluded": 38
+      },
+      "status": {
+        "todo": 11,
+        "in_progress": 19,
+        "done": 0
+      },
+      "quality": {
+        "user_story_format": 97,
+        "acceptance_criteria": 93
+      },
+      "dor": {
+        "target_user_defined": 97,
+        "user_journey_mapped": 90,
+        "acceptance_criteria_written": 93,
+        "design_ux_ready": 83,
+        "technical_review_done": 43,
+        "no_blockers": 83
+      },
+      "releases": [
+        {
+          "name": "Release 2: Search, Audio learning & Daily learning ",
+          "total": 9,
+          "done": 0,
+          "target_date": null
+        },
+        {
+          "name": "Release 1: Foundations ",
+          "total": 10,
+          "done": 0,
+          "target_date": null
+        },
+        {
+          "name": "QA Fixes",
+          "total": 1,
+          "done": 0,
+          "target_date": null
+        }
+      ]
+    },
+    "ECW": {
+      "name": "Express City Wash",
+      "color": "#a78bfa",
+      "score": 5.1,
+      "issues": {
+        "total": 77,
+        "stories": 72,
+        "epics": 5,
+        "backlog_excluded": 23
+      },
+      "status": {
+        "todo": 3,
+        "in_progress": 1,
+        "done": 73
+      },
+      "quality": {
+        "user_story_format": 46,
+        "acceptance_criteria": 57
+      },
+      "dor": {
+        "target_user_defined": 46,
+        "user_journey_mapped": 43,
+        "acceptance_criteria_written": 57,
+        "design_ux_ready": 36,
+        "technical_review_done": 47,
+        "no_blockers": 83
+      },
+      "releases": [
+        {
+          "name": "Tablet/TV",
+          "total": 2,
+          "done": 2,
+          "target_date": null
+        },
+        {
+          "name": "First of October Release",
+          "total": 1,
+          "done": 0,
+          "target_date": null
+        },
+        {
+          "name": "After Passover",
+          "total": 2,
+          "done": 2,
+          "target_date": null
+        },
+        {
+          "name": "Requests & Improvements",
+          "total": 1,
+          "done": 1,
+          "target_date": null
+        },
+        {
+          "name": "Before Passover",
+          "total": 4,
+          "done": 4,
+          "target_date": null
+        },
+        {
+          "name": "Change order",
+          "total": 4,
+          "done": 4,
+          "target_date": null
+        },
+        {
+          "name": "Pango Subscriptions",
+          "total": 2,
+          "done": 2,
+          "target_date": null
+        },
+        {
+          "name": "CRM Console V2- Improvements & Client Requirements",
+          "total": 1,
+          "done": 1,
+          "target_date": null
+        },
+        {
+          "name": "February 25",
+          "total": 3,
+          "done": 3,
+          "target_date": null
+        },
+        {
+          "name": "CRM Console v2 - Station Manager Beta",
+          "total": 25,
+          "done": 25,
+          "target_date": null
+        },
+        {
+          "name": "Pango ",
+          "total": 6,
+          "done": 6,
+          "target_date": null
+        },
+        {
+          "name": "Week 28",
+          "total": 2,
+          "done": 2,
+          "target_date": null
+        },
+        {
+          "name": "Week 26",
+          "total": 2,
+          "done": 2,
+          "target_date": null
+        },
+        {
+          "name": "Week 25",
+          "total": 1,
+          "done": 1,
+          "target_date": null
+        }
+      ]
+    },
+    "BUD": {
+      "name": "AMIT Lemida Builder",
+      "color": "#f472b6",
+      "score": 4.4,
+      "issues": {
+        "total": 52,
+        "stories": 14,
+        "epics": 3,
+        "backlog_excluded": 10
+      },
+      "status": {
+        "todo": 1,
+        "in_progress": 2,
+        "done": 49
+      },
+      "quality": {
+        "user_story_format": 79,
+        "acceptance_criteria": 36
+      },
+      "dor": {
+        "target_user_defined": 79,
+        "user_journey_mapped": 43,
+        "acceptance_criteria_written": 36,
+        "design_ux_ready": 43,
+        "technical_review_done": 0,
+        "no_blockers": 100
+      },
+      "releases": [
+        {
+          "name": "Moved Done",
+          "total": 1,
+          "done": 1,
+          "target_date": null
+        },
+        {
+          "name": "Week 24-25 - QA",
+          "total": 1,
+          "done": 1,
+          "target_date": null
+        },
+        {
+          "name": "Week 15",
+          "total": 1,
+          "done": 1,
+          "target_date": null
+        },
+        {
+          "name": "Week 16",
+          "total": 1,
+          "done": 1,
+          "target_date": null
+        },
+        {
+          "name": "Week 20",
+          "total": 1,
+          "done": 1,
+          "target_date": null
+        },
+        {
+          "name": "Week 22 - Builder v.1 QA",
+          "total": 1,
+          "done": 1,
+          "target_date": null
+        },
+        {
+          "name": "Week 27-28",
+          "total": 1,
+          "done": 1,
+          "target_date": null
+        },
+        {
+          "name": "Week 19",
+          "total": 1,
+          "done": 1,
+          "target_date": null
+        },
+        {
+          "name": "Week 17+18",
+          "total": 2,
+          "done": 2,
+          "target_date": null
+        },
+        {
+          "name": "Q3 M7",
+          "total": 1,
+          "done": 1,
+          "target_date": null
+        },
+        {
+          "name": "10/11/24",
+          "total": 1,
+          "done": 1,
+          "target_date": null
+        },
+        {
+          "name": "Q3 M2",
+          "total": 1,
+          "done": 1,
+          "target_date": null
+        },
+        {
+          "name": "Q1 M5",
+          "total": 1,
+          "done": 1,
+          "target_date": null
+        },
+        {
+          "name": "12/03/25",
+          "total": 1,
+          "done": 1,
+          "target_date": null
+        },
+        {
+          "name": "27/08/25 - 08/09/25 FEATURES",
+          "total": 1,
+          "done": 1,
+          "target_date": null
+        }
+      ]
+    }
+  },
+  "history": [
+    {
+      "date": "2026-02-26",
+      "scores": {
+        "SFC": 4.2,
+        "NFK": 6.8,
+        "PH": 8.2,
+        "ECW": 5.1,
+        "BUD": 4.4
+      }
+    }
+  ]
+}
